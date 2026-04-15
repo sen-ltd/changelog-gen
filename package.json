@@ -1,0 +1,26 @@
+{
+  "name": "changelog-gen",
+  "version": "0.1.0",
+  "description": "A tiny, zero-dependency Node CLI that generates a CHANGELOG.md fragment from conventional commits in a git range. No release automation, no version bumps, just the markdown.",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "changelog-gen": "dist/main.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0",
+    "vitest": "^2.1.0"
+  }
+}

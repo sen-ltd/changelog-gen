@@ -135,3 +135,10 @@ already know what they want and just want the markdown.
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/changelog-gen/
+- 📝 dev.to: https://dev.to/sendotltd/git-log-pretty-is-a-tiny-dsl-building-a-zero-dep-changelog-generator-def
+<!-- /sen-publish:links -->
